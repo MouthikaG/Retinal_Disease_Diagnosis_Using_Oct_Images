@@ -1,80 +1,51 @@
-\# Deep Learning-Based Computer-Aided Diagnosis of Retinal Diseases Using OCT Images
+Deep Learning-Based Computer-Aided Diagnosis of Retinal Diseases Using OCT Images
 
-
-
-\## Project Overview
+Project Overview
 
 This project focuses on developing a deep learning-based Computer-Aided Diagnosis (CAD) system for identifying retinal diseases using Optical Coherence Tomography (OCT) images.
 
-
-
 The objective is to explore deep learning techniques for automated retinal image analysis and disease classification.
 
+Project Repository Structure
 
-
-\## Project Repository Structure
-
-
-
-```text
-
-Retinal\_Disease\_Diagnosis\_Using\_Oct\_Images/
-
+Retinal_Disease_Diagnosis_Using_Oct_Images/
 │
-
-├── AI\_In\_Medicine\_Complete (1).ipynb
-
+├── AI_In_Medicine_Complete (1).ipynb
 ├── .gitignore
-
 └── README.md
 
-```
+Technologies Used
 
+Python
 
+Google Colab
 
-\## Technologies Used
+Deep Learning
 
-\- Python
+Medical Image Processing
 
-\- Google Colab
+OCT Image Analysis
 
-\- Deep Learning
+Dataset
 
-\- Medical Image Processing
+The dataset is used for model development and experimentation.
 
-\- OCT Image Analysis
+Note: The original dataset archive is not included in this GitHub repository due to its large file size.
 
-
-
-\## Dataset
-
-The dataset is used for model development and experimentation. 
-
-
-
-\*\*Note:\*\* The original dataset archive is not included in this GitHub repository due to its large file size.
-
-
-
-\## Implementation
+Implementation
 
 The complete project implementation and experiments are available in the Jupyter Notebook.
 
+How to Run
 
+Clone this repository.
 
-\## How to Run
+Open the .ipynb file using Google Colab or Jupyter Notebook.
 
-1\. Clone this repository.
+Upload or configure the required dataset.
 
-2\. Open the `.ipynb` file using Google Colab or Jupyter Notebook.
+Execute the notebook cells.
 
-3\. Upload or configure the required dataset.
-
-4\. Execute the notebook cells.
-
-
-
-\## Project Domain
+Project Domain
 
 Healthcare | Artificial Intelligence | Deep Learning | Medical Image Analysis
-
